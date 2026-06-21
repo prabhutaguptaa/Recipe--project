@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Frijole&family=Knewave&family=Rubik+Microbe&display=swap');
+body{
+    /* background-color: rgb(207, 181, 187); */
+    color: rgb(228, 231, 234);
+    position: relative;
+    background: radial-gradient(circle at left,rgb(204, 98, 69), rgb(187, 148, 69),rgb(247, 231, 82));
+}
+.hdg{
+    display: flex;
+    position: fixed;       /* hamesha top pe chipka rahega */
+  top: 0;
+  left: 50%;             /*screen ke center se start*/
+  transform: translateX(-50%); /*centre s align krne k liye*/
+    flex-direction: row;
+    background-color:  darkgoldenrod;
+    align-items: center;
+    justify-content: space-between;
+    height: 8vmin;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    width: 80vw;
+    margin: auto;
+    top: 0%;
+z-index: 1000;
+}
+.left {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px ;
+
+}
+/* / */
+#para1{
+    font-family: "Knewave", system-ui;
+    color: rgb(82, 75, 75);
+    font-size: xx-large;
+
+
+}
+/* .ryt{
+    margin-right:  8px;
+} */
+.ryt a{
+    text-decoration: none;
+    padding-right: 10px;
+
+    /* margin-right: 9px; */
+    color: black;
+    font-size: medium;
+    font-weight: 200;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+/* .midLeft{
+    /* box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px; */
+/* background-color: aqua; */
+/* } */ 
+.middleBox{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+background-color: rgb(190, 189, 152);
+width: 78vw;
+margin: auto;
+height: 20vw;
+    padding: 2px 4px;
+
+}
+.middleBox form{
+    display: flex;
+    flex-direction: column;
+    /* width: 40vw; */
+    height: 40px;
+    margin: 3px 4px;
+}
+.midLeft{
+    padding: 2px 4px;
+    height: 15vw;
+    width: 30vw;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.wide{
+    display: inline;
+    height: 40px;
+    line-height: 40px;
+margin: 3px 3px;
+font-size: 16px;
+box-sizing: border-box;
+border-radius: 8%;
+border: none;
+padding: 2px 2px;
+
+box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#searchBtn{
+    background-color: rgb(138, 138, 172);
+}
+.midRyt{
+    padding: 2px 4px;
+    height: 15vw;
+    width: 30vw;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.upLdicon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fileLoad{
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-evenly;
+}
+#btn2{
+    width: 28vmin;
+    padding: 3px 3px;
+}
+/* .fileBtn, .fileBrowse {
+  flex: 1; /* optional equal width */
+/* } */ 
+.result{
+    width: 90vw;
+    margin: auto;
+    height: 95vw;
+    background-color: rgb(207, 147, 102);
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 30px 90px;
+    padding: 10px 15px;
+    /* display: flex; */
+    /* flex-direction: column; */
+}
+.recipeResult{
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 97%;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+.imageRst{
+    /* background-color: blueviolet; */
+    width: 40%;
+    height: 40%;
+border-radius: 10px;
+/* align-self: flex-start; */
+align-self: flex-start;
+margin-top: 10vmin;
+padding-top: 20px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+.instruction{
+    background-color: brown;
+    width: 56%;
+    height: 95%;
+display: flex;
+flex-direction: column;
+justify-content: space-around;
+border-radius: 10px;
+box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+
+}
+.instruc{
+    /* background-color: rgb(138, 19, 76); */
+    width: 100%;
+    height: 100%;
+display: flex;
+margin-top: 0;
+padding: 0;
+/* flex-direction: column; */
+justify-content: space-around;
+box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+
+}
+.ingredients{
+    /* background-color: chartreuse; */
+    margin: 0%;
+    padding: 0%;
+    width: 40%;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+.instruction h3{
+    height: 5vmin;
+box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    margin: 2px 4px;
+    /* background-color: aliceblue; */
+}
+.instructionRESULT{
+    /* background-color: rgb(176, 207, 176); */
+    margin: 0%;
+    padding: 0%;
+    width: 57%;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+
+}

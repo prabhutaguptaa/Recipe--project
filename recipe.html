@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="recepei.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Frijole&family=Knewave&family=Rubik+Microbe&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="hdg">
+            <div class="left">
+                <i class="fa-solid fa-bowl-rice" style="font-size: xx-large; color: rgb(243, 244, 224); padding-right: 10px;"></i>
+                <p id="para1">Recipe Finder</p>
+            </div>
+            <div class="ryt">
+                <nav>
+                    <a href="">Home</a>
+                    <a href="">Search</a>
+                    <a href="">Upload Photo</a>
+                    <a href="">Favorites</a>
+     <i class="fa-brands fa-rocketchat" style="padding-right: 5px;"></i>
+                </nav>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="middleBox">
+            <div class="midLeft">
+            <section>
+                <p style="font-size: large; font-weight: 600; font-style: oblique; box-shadow: rgba(70, 88, 77, 0.3) 0px 19px 38px, rgba(135, 157, 93, 0.22) 0px 15px 12px;">Search Recipe </p>
+                <form action="">
+                <input type="text" placeholder="Enter dish name or ingridient..." class="wide" autofocus autocomplete="on" id="inputBtn">
+                <input type="submit" value="Search" class="wide" id="searchBtn" >
+                </form>
+            </section>
+            </div>
+            <div class="midRyt">
+                    <p style="font-size: large; font-weight: 600; padding-left: 10px;  box-shadow: rgba(70, 88, 77, 0.3) 0px 19px 38px, rgba(135, 157, 93, 0.22) 0px 15px 12px;font-style: oblique;">Upload Dish Photo</p>
+
+                <section>
+                        <div class="upLdicon">
+                            <i class="fa-solid fa-file-arrow-up" style="font-size: 30px;"></i>
+                            <h4>Upload a photo of Your Dish</h4>
+                        </div>
+<div class="fileLoad">
+    <div class="fileBtn">
+        <button form="fileBr"  class="fa-solid fa-folder-closed" id="btn2" ><input type="file" accept="image/*"></button>
+    <div class="fileBrowse">
+        <form action="" name="fileBr">
+            <input type="submit" value="Browse" id="btn2" style="height: 35px; background-color: chocolate; border: none;">
+        </form>
+    </div>
+</div>                    
+                </section>
+            </div>
+        </div>
+        <div class="result">
+            <h2 id="Resul" style="color: brown;font-family: 'Frijole'; box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;"></h2>
+            <div class="recipeResult">
+                <div class="imageRst">
+                    <img   id="dishImg"  style="width: 100%; background-size: cover;"></img>
+                </div>
+                <div class="instruction">
+                    <h3 id="dishName"></h3>
+                <div class="instruc">
+                    <div class="ingredients">
+                        <!-- <h4>Ingridient</h4> -->
+                    </div>
+                    <div class="instructionRESULT">
+                        <!-- <h4>Instruction</h4> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </main>
+
+</body>
+<script src="recepei.js"></script>
+</html>
